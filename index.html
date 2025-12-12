@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rushi Thokare — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1020; --accent:#7c3aed; --muted:#94a3b8; --glass: rgba(255,255,255,0.04);
+      --glass-2: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#071126 0%, #071a2a 60%);color:#e6eef8}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:36px auto;padding:24px}
+
+    /* Header */
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:84px;height:84px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 30px rgba(124,58,237,0.18);flex:0 0 84px}
+    .logo svg{width:44px;height:44px;filter:drop-shadow(0 6px 18px rgba(12,34,99,0.35))}
+    h1{margin:0;font-size:22px}
+    .subtitle{color:var(--muted);margin-top:6px;font-size:14px}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:center;margin-top:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));border-radius:14px;padding:20px;box-shadow:0 10px 40px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    .intro h2{margin:0 0 6px 0;font-size:20px}
+    .intro p{margin:0;color:var(--muted)}
+    .cta{margin-top:14px;display:flex;gap:10px}
+    .btn{background:linear-gradient(90deg,var(--accent),#06b6d4);color:white;padding:10px 14px;border-radius:10px;font-weight:600;border:none;cursor:pointer}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    /* Skill chips */
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+    .chip{padding:8px 10px;border-radius:999px;background:var(--glass);color:var(--muted);font-size:13px;border:1px solid rgba(255,255,255,0.02)}
+
+    /* Right column */
+    .profile-pic{width:100%;height:100%;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+    .profile-pic img{width:100%;height:100%;object-fit:cover;display:block}
+
+    /* Projects */
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}
+    .project{padding:16px;border-radius:12px;background:linear-gradient(180deg,var(--card),#07102a);border:1px solid rgba(255,255,255,0.03)}
+    .project h3{margin:0 0 6px 0;font-size:16px}
+    .project p{margin:0;color:var(--muted);font-size:13px}
+    .badges{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+    .badge{font-size:12px;padding:6px 8px;border-radius:999px;background:var(--glass-2);color:var(--muted);border:1px solid rgba(255,255,255,0.02)}
+
+    /* Footer */
+    footer{margin-top:36px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Floating social */
+    .social{position:fixed;right:20px;bottom:20px;display:flex;flex-direction:column;gap:10px}
+    .social a{width:44px;height:44px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.03);color:#fff}
+
+    /* Hover effects */
+    .project:hover{transform:translateY(-6px);transition:transform .28s cubic-bezier(.2,.9,.3,1);box-shadow:0 18px 50px rgba(2,6,23,0.7)}
+    .logo:focus,.logo:hover{transform:translateY(-6px) scale(1.02);transition:all .25s ease}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .container{padding:16px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo" title="Rushi Thokare">
+        <!-- Simple monogram SVG logo -->
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#ffffff" stop-opacity="0.96" />
+              <stop offset="1" stop-color="#000000" stop-opacity="0.14" />
+            </linearGradient>
+          </defs>
+          <rect width="100" height="100" rx="18" fill="url(#g1)" opacity="0.06" />
+          <path d="M24 72L40 28L56 72H50L48 64L44 48H40L36 64L34 72H24Z" fill="white" opacity="0.95" />
+        </svg>
+      </div>
+      <div>
+        <h1>Rushi Thokare</h1>
+        <div class="subtitle">Data Science · Machine Learning · Python</div>
+      </div>
+    </header>
+
+    <div class="hero">
+      <div class="card intro">
+        <h2>Hi — I build data-driven solutions and ML models that matter.</h2>
+        <p>I am a Data Science student focusing on predictive modeling, EDA, and production-ready ML systems. I combine clean code, strong visualization and explainability to deliver insights stakeholders can trust.</p>
+
+        <div class="chips" aria-hidden>
+          <div class="chip">Python</div>
+          <div class="chip">Pandas</div>
+          <div class="chip">Scikit-learn</div>
+          <div class="chip">TensorFlow</div>
+          <div class="chip">Power BI</div>
+          <div class="chip">SQL</div>
+          <div class="chip">Flask</div>
+        </div>
+
+        <div class="cta">
+          <a class="btn" href="#projects">See Projects</a>
+          <a class="btn ghost" href="mailto:rushi@example.com">Contact Me</a>
+        </div>
+
+        <div style="margin-top:14px;color:var(--muted);font-size:13px">Latest: Built an end-to-end delinquency risk model for Geldium — improved recall by 18%.</div>
+      </div>
+
+      <aside class="card">
+        <div class="profile-pic">
+          <!-- Replace src with your portrait image -->
+          <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Profile picture">
+        </div>
+        <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <div style="font-weight:700">Rushi Thokare</div>
+            <div style="color:var(--muted);font-size:13px">Data Science Student</div>
+          </div>
+          <div style="text-align:right">
+            <div style="font-weight:800;color:var(--accent);font-size:18px">3+</div>
+            <div style="font-size:12px;color:var(--muted)">Projects</div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px;display:flex;gap:8px">
+          <a class="btn ghost" href="https://github.com/yourusername" target="_blank">GitHub</a>
+          <a class="btn ghost" href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+        </div>
+      </aside>
+    </div>
+
+    <section id="projects">
+      <h2 style="margin-bottom:8px">Highlighted Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Financial Delinquency Risk Prediction (Geldium)</h3>
+          <p>End-to-end pipeline: EDA, feature engineering, model selection, explainability and simple Flask deployment for inference.</p>
+          <div class="badges">
+            <span class="badge">Python</span>
+            <span class="badge">XGBoost</span>
+            <span class="badge">Power BI</span>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Retail Sales Analytics Dashboard</h3>
+          <p>Interactive dashboards for executive & marketing views — time-series trends, top products and country-level demand.</p>
+          <div class="badges">
+            <span class="badge">Tableau</span>
+            <span class="badge">SQL</span>
+            <span class="badge">EDA</span>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Neural Network Implementation & Notes</h3>
+          <p>Custom implementation of a feed-forward neural network with experiments on learning rates and regularization.</p>
+          <div class="badges">
+            <span class="badge">NumPy</span>
+            <span class="badge">ANN</span>
+            <span class="badge">Experiment Logs</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section style="margin-top:18px" id="skills">
+      <h2 style="margin-bottom:8px">Skills & Tools</h2>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <div class="chip">Python</div>
+        <div class="chip">Pandas</div>
+        <div class="chip">Scikit-learn</div>
+        <div class="chip">TensorFlow</div>
+        <div class="chip">SQL</div>
+        <div class="chip">Power BI</div>
+        <div class="chip">Tableau</div>
+        <div class="chip">Git</div>
+      </div>
+    </section>
+
+    <section style="margin-top:20px" id="contact">
+      <h2>Contact</h2>
+      <div class="card" style="display:flex;gap:18px;flex-wrap:wrap;align-items:center">
+        <div style="flex:1;min-width:220px">
+          <p style="margin:0 0 6px 0">Email</p>
+          <div style="font-weight:700">rushi@example.com</div>
+        </div>
+        <div style="flex:1;min-width:220px">
+          <p style="margin:0 0 6px 0">Resume</p>
+          <a class="btn" href="#">Download PDF</a>
+        </div>
+        <div style="flex:1;min-width:220px">
+          <p style="margin:0 0 6px 0">Availability</p>
+          <div style="color:var(--muted)">Open to internships & project collaborations</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Rushi Thokare · Built with ✨ · <a href="#projects">Projects</a>
+    </footer>
+  </div>
+
+  <div class="social" aria-hidden>
+    <a href="https://github.com/yourusername" title="GitHub" target="_blank">G</a>
+    <a href="https://linkedin.com/in/yourprofile" title="LinkedIn" target="_blank">in</a>
+  </div>
+</body>
+</html>
